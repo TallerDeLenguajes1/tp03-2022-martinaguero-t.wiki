@@ -1,6 +1,6 @@
 # Hola! Esta es la Wiki de mi repositorio para el TP3.
 
-**5) ¿Qué es una Wiki? ¿Para que suele usarse? Investigue cómo usar la Wiki de Github.**
+_**5) ¿Qué es una Wiki? ¿Para que suele usarse? Investigue cómo usar la Wiki de Github.**_
 
 Las Wiki son una sección del repositorio de Github que se pueden usar para añadir documentación sobre el proyecto sobre el cuál se está trabajando o sobre los archivos del repositorio.
 
@@ -8,7 +8,7 @@ A diferencia del archivo README.md, que se suele usar para dar una introducción
 
 Fuente: [About wikis - Github](https://docs.github.com/es/communities/documenting-your-project-with-wikis/about-wikis).
 
-**6) Explique con sus propias palabras la diferencia entre memoria estática y dinámica. ¿Cuáles son las características de cada una? ¿En qué casos se debe usar cada una?**
+_**6) Explique con sus propias palabras la diferencia entre memoria estática y dinámica. ¿Cuáles son las características de cada una? ¿En qué casos se debe usar cada una?**_
 
 Al hablar de memoria estática y memoria dinámica nos referimos a la forma en la cual se hace uso de la memoria de la computadora en los programas con los cuales estamos trabajando. Para almacenar datos y trabajar con ellos en estos programas, usamos principalmente las variables, que se alojan en la memoria. 
 
